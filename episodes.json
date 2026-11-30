@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T15:08:55.709835+00:00",
+  "generatedAt": "2026-11-30T15:57:12.897422+00:00",
   "catalogSource": "https://www.rogergraf.ch/hoerspiele",
   "srfSource": "https://www.srf.ch/audio/maloney",
   "count": 407,
@@ -1603,7 +1603,13 @@
       "firstYear": 1997,
       "archiveUrl": "https://www.rogergraf.ch/hoerspiele#item167",
       "number": 167,
-      "id": "pm-167-die-saisonkarte"
+      "id": "pm-167-die-saisonkarte",
+      "assetId": "fcd588f4-68f5-3dc3-85db-b373044d82f4",
+      "airDate": "2026-11-29",
+      "audioUrl": "https://download-media.srf.ch/world/audio/Maloney_radio/2026/10/Maloney_radio_AUDI20261129_NR_0001_1fb6d02b61744dea999e6a6c2f779fbb.mp3",
+      "validTo": "2027-11-29T11:10:00+01:00",
+      "srfUrl": "https://www.srf.ch/audio/maloney/die-saisonkarte?id=fcd588f4-68f5-3dc3-85db-b373044d82f4",
+      "audioAvailable": true
     },
     {
       "title": "Der Fasnachtsmörder",
@@ -2962,10 +2968,8 @@
       "id": "pm-287-der-balkonmorder",
       "assetId": "d68bfaff-6e1b-3543-b45f-252507738564",
       "airDate": "2025-11-30",
-      "audioUrl": "https://download-media.srf.ch/world/audio/Maloney_radio/2025/11/Maloney_radio_AUDI20251130_NR_0006_a8b4ff1f9cec4282a14dd79eb97632f8.mp3",
-      "validTo": "2026-11-30T11:10:00+01:00",
       "srfUrl": "https://www.srf.ch/audio/maloney/der-balkonmorder?id=d68bfaff-6e1b-3543-b45f-252507738564",
-      "audioAvailable": true
+      "audioAvailable": false
     },
     {
       "title": "Der unsichtbare Schatz",
@@ -3627,11 +3631,7 @@
       "firstYear": 2012,
       "archiveUrl": "https://www.rogergraf.ch/hoerspiele#item349",
       "number": 349,
-      "id": "pm-349-die-verschwundene-frau",
-      "assetId": "ee1e727b-7efd-4c21-8417-7d737bcdf2e2",
-      "airDate": "2022-04-24",
-      "srfUrl": "https://www.srf.ch/audio/maloney/die-verschwundene-frau?id=ee1e727b-7efd-4c21-8417-7d737bcdf2e2",
-      "audioAvailable": false
+      "id": "pm-349-die-verschwundene-frau"
     },
     {
       "title": "Der letzte Gang",
