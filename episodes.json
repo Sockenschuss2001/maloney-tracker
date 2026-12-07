@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:57:12.897422+00:00",
+  "generatedAt": "2026-12-07T15:57:11.367726+00:00",
   "catalogSource": "https://www.rogergraf.ch/hoerspiele",
   "srfSource": "https://www.srf.ch/audio/maloney",
   "count": 407,
@@ -1010,10 +1010,8 @@
       "id": "pm-108-aus-heiterem-himmel",
       "assetId": "6b074eae-a116-30db-acfc-f46cd77de4b9",
       "airDate": "2025-12-07",
-      "audioUrl": "https://download-media.srf.ch/world/audio/Maloney_radio/2025/12/Maloney_radio_AUDI20251207_NR_0003_612554eaf43e4abdacd8bf927947f55b.mp3",
-      "validTo": "2026-12-07T11:10:00+01:00",
       "srfUrl": "https://www.srf.ch/audio/maloney/aus-heiterem-himmel?id=6b074eae-a116-30db-acfc-f46cd77de4b9",
-      "audioAvailable": true
+      "audioAvailable": false
     },
     {
       "title": "Der Postraub",
@@ -2719,11 +2717,7 @@
       "firstYear": 2004,
       "archiveUrl": "https://www.rogergraf.ch/hoerspiele#item266",
       "number": 266,
-      "id": "pm-266-die-nichtschwimmer",
-      "assetId": "8946ae96-a8fe-4157-b5e1-fc2f04c220e0",
-      "airDate": "2022-05-01",
-      "srfUrl": "https://www.srf.ch/audio/maloney/die-nichtschwimmer?id=8946ae96-a8fe-4157-b5e1-fc2f04c220e0",
-      "audioAvailable": false
+      "id": "pm-266-die-nichtschwimmer"
     },
     {
       "title": "Der Regenschirm",
@@ -3429,7 +3423,13 @@
       "firstYear": 2010,
       "archiveUrl": "https://www.rogergraf.ch/hoerspiele#item328",
       "number": 328,
-      "id": "pm-328-das-zweite-standbein"
+      "id": "pm-328-das-zweite-standbein",
+      "assetId": "43b5e731-2f31-3f8f-bfc1-37ed09ed292a",
+      "airDate": "2026-12-06",
+      "audioUrl": "https://download-media.srf.ch/world/audio/Maloney_radio/2026/11/Maloney_radio_AUDI20261206_NR_0001_c7c586be45424a8691f4aa4081115a74.mp3",
+      "validTo": "2027-12-06T11:10:00+01:00",
+      "srfUrl": "https://www.srf.ch/audio/maloney/das-zweite-standbein?id=43b5e731-2f31-3f8f-bfc1-37ed09ed292a",
+      "audioAvailable": true
     },
     {
       "title": "Eiseskälte",
